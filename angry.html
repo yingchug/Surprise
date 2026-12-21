@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Wait a second...</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      background-color: #1a1625;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: system-ui, -apple-system, sans-serif;
+      position: relative;
+      overflow: hidden;
+
+      background-image: url("Images/bgangry.jpg");
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+    }
+
+    .sticker {
+      position: fixed;
+      pointer-events: none; 
+      user-select: none;
+    }
+
+    .s1 {
+      width: 150px;
+      top: 15%;
+      left: 15%;
+      transform: rotate(-12deg);
+      z-index: 2;
+    }
+
+
+    .s2 {
+      width: 190px;
+      bottom: 74px;
+      right: 180px;
+      transform: rotate(19deg);
+      z-index: 0; 
+    }
+
+    .box {
+      position: relative;
+      z-index: 1;
+      background-color: #e63946;
+      color: #ffffff;
+      padding: 56px 48px;
+      border-radius: 24px;
+      max-width: 650px;
+      width: 90%;
+      box-shadow: 0 16px 40px rgba(255, 77, 109, 0.3);
+      text-align: center;
+    }
+
+    .box h2 {
+      font-size: 1.8rem;
+      margin-bottom: 14px;
+    }
+
+    .box p {
+      font-size: 1.15rem;
+      margin-bottom: 28px;
+      opacity: 0.95;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #f1faee;
+      color: #c9184a;
+      font-weight: 700;
+      font-size: 1.05rem;
+      padding: 14px 28px;
+      border-radius: 999px;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: scale(1.06);
+    }
+  </style>
+</head>
+<body>
+
+
+  <img src="Images/angry-cat.gif" alt="" class="sticker s1" />
+  <img src="Images/angry1.png" alt="" class="sticker s2" />
+
+  <!-- Main content box -->
+  <div class="box">
+    <h2>You sure you don't wanna see it?</h2>
+    <p>I know you wanna see the surprise go back, my dear (-_- #)</p>
+    <a href="Surprise.html" class="btn">I wanna see it!!</a>
+  </div>
+
+</body>
+</html>
